@@ -21,3 +21,15 @@ Return
 
 Return
 - timestamp of the last refresh of the database
+
+
+`GET /api/v1/models/search/findByNameContains?contains=`
+
+Return
+- array of JSON objects of models with names that contain the passed value
+
+
+`GET /api/v1/models/count`
+
+Return
+- JSON object with the key "count" and the number of models in the repository
